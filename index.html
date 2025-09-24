@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Lingua Explorer Lab – Mandarin & Taiwanese for Kids in Germany</title>
+  <meta name="description" content="Private ‘chef‑style’ CLIL tutoring for kids in Germany: Learn Mandarin & Taiwanese through SDG themes, math, and stories. Book a trial now!" />
+  <meta property="og:title" content="Lingua Explorer Lab – Mandarin & Taiwanese for Kids in Germany" />
+  <meta property="og:description" content="Learn Mandarin & Taiwanese via SDG themes, Math & stories. Chef‑style CLIL lessons. 30€/hr. Book a trial lesson." />
+  <meta property="og:type" content="website" />
+  <meta name="color-scheme" content="light only" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#fffefc;--ink:#1d2229;--muted:#5a6779;--brand:#1f6feb;--brand2:#7c3aed;--accent:#15b097;--surface:#ffffff;--ring:#c7d2fe;--shadow:0 10px 25px rgba(0,0,0,.08)}
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial,"Noto Sans",sans-serif;color:var(--ink);background:var(--bg)}
+    a{color:var(--brand);text-decoration:none}
+    .container{max-width:1100px;margin:0 auto;padding:0 20px}
+    .btn{display:inline-block;padding:12px 18px;border:none;border-radius:14px;background:linear-gradient(135deg,var(--brand),var(--brand2));color:#fff;font-weight:700;cursor:pointer;box-shadow:var(--shadow);transition:.2s transform}
+    .btn:hover{transform:translateY(-2px)}
+    .btn-outline{background:#fff;color:var(--brand);border:2px solid var(--brand)}
+    .pill{display:inline-block;padding:6px 10px;border-radius:999px;background:#eef5ff;color:#184a9e;font-weight:600;font-size:12px;letter-spacing:.3px}
+    .card{background:var(--surface);border:1px solid #eef1f4;border-radius:18px;box-shadow:var(--shadow)}
+    header{position:sticky;top:0;background:rgba(255,255,255,.9);backdrop-filter:saturate(180%) blur(8px);border-bottom:1px solid #f0f2f5;z-index:10}
+    .nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+    .brand{display:flex;gap:10px;align-items:center}
+    .logo{width:36px;height:36px;border-radius:10px;background:conic-gradient(from 180deg at 50% 50%, var(--brand), var(--brand2), var(--accent));box-shadow:inset 0 0 0 2px #fff,var(--shadow)}
+    .brand h1{font-size:18px;margin:0}
+    .navlinks{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+    .lang-switch{display:flex;gap:6px;align-items:center}
+    .lang-switch button{font-size:12px;border:1px solid #e6e9ee;border-radius:10px;background:#fff;padding:6px 10px;cursor:pointer}
+    .hero{padding:58px 0 28px}
+    .hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:24px;align-items:center}
+    @media (max-width:900px){.hero-grid{grid-template-columns:1fr}}
+    .headline{font-size:38px;line-height:1.1;margin:10px 0 12px}
+    .sub{color:var(--muted);font-size:16px;margin:0 0 18px}
+    .illust{aspect-ratio:4/3;border-radius:18px;background:linear-gradient(135deg,#dbeafe,#ede9fe);position:relative;overflow:hidden}
+    .chefhat{position:absolute;inset:auto 16px 16px auto;width:72px;height:72px;border-radius:16px;background:#fff;display:grid;place-items:center;box-shadow:var(--shadow)}
+    .section{padding:42px 0}
+    .section h2{font-size:28px;margin:0 0 10px}
+    .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    @media (max-width:900px){.grid-3{grid-template-columns:1fr}}
+    .feature{padding:20px}
+    .kicker{font-size:12px;text-transform:uppercase;letter-spacing:.2em;color:var(--muted)}
+    .list{margin:8px 0 0 0;padding:0 0 0 18px;color:var(--muted)}
+    .two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+    @media (max-width:700px){.two{grid-template-columns:1fr}}
+    .foot{padding:28px 0;color:var(--muted);font-size:14px;border-top:1px solid #eef1f4}
+    .hidden{display:none!important}
+    nav a{font-weight:600}
+    .active{text-decoration:underline}
+    .blog-item{padding:18px}
+    .blog-item h3{margin:6px 0}
+    .price-tag{font-size:22px;font-weight:800}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <div class="logo" aria-hidden="true"></div>
+        <h1 data-i18n="brand_name">Lingua Explorer Lab</h1>
+      </div>
+      <nav class="navlinks">
+        <a href="#home" data-route="home" data-i18n="nav_home" class="active">Home</a>
+        <a href="#courses" data-route="courses" data-i18n="nav_courses">Courses</a>
+        <a href="#pricing" data-route="pricing" data-i18n="nav_pricing">Pricing</a>
+        <a href="#testimonials" data-route="testimonials" data-i18n="nav_testimonials">Testimonials</a>
+        <a href="#blog" data-route="blog" data-i18n="nav_blog">Blog</a>
+        <a href="#book" class="btn" data-route="book" data-i18n="nav_book">Book Trial</a>
+        <div class="lang-switch" aria-label="Language">
+          <span class="pill">🌐</span>
+          <button data-lang="en">EN</button>
+          <button data-lang="de">DE</button>
+          <button data-lang="zh">中文</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HOME -->
+    <section id="home" class="hero route">
+      <div class="container hero-grid">
+        <div>
+          <span class="pill" data-i18n="hero_pill">Bilingual • SDGs • CLIL • 1:1 & Mini-Group</span>
+          <h2 class="headline" data-i18n="hero_title">Learn Mandarin & Taiwanese through SDG themes, Math & Stories</h2>
+          <p class="sub" data-i18n="hero_sub">Private ‘chef‑style’ CLIL lessons for kids in Germany (ages 6–12).</p>
+          <div class="two" style="align-items:start">
+            <a class="btn" href="#book" data-route="book" data-i18n="cta_book">Book Trial</a>
+            <a class="btn btn-outline" href="#courses" data-route="courses" data-i18n="cta_courses">View Courses</a>
+          </div>
+          <p class="sub" style="margin-top:10px" data-i18n="hero_note">Deutsch‑friendly | Game‑based | Weekly parent recap</p>
+        </div>
+        <div class="card illust" aria-hidden="true">
+          <div class="chefhat">👩‍🍳📚</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- COURSES -->
+    <section id="courses" class="section route hidden">
+      <div class="container">
+        <h2 data-i18n="courses_h">Courses (CLIL × SDG)</h2>
+        <div class="grid-3">
+          <div class="card feature">
+            <div class="kicker" data-i18n="why_kicker">Why Us</div>
+            <h3 data-i18n="why_title1">Chef‑Style, Tailored</h3>
+            <ul class="list">
+              <li data-i18n="why_l1">1:1 or 2–4 kids micro‑class</li>
+              <li data-i18n="why_l2">30–60 min focused sessions</li>
+              <li data-i18n="why_l3">Level & interests first</li>
+            </ul>
+          </div>
+          <div class="card feature">
+            <div class="kicker">CLIL • SDGs</div>
+            <h3 data-i18n="why_title2">Language + Content</h3>
+            <ul class="list">
+              <li data-i18n="why2_l1">Math word problems in Mandarin/Taiwanese</li>
+              <li data-i18n="why2_l2">Global topics: oceans, cities, health</li>
+              <li data-i18n="why2_l3">Story‑based tasks & projects</li>
+            </ul>
+          </div>
+          <div class="card feature">
+            <div class="kicker" data-i18n="why_kicker3">Parents</div>
+            <h3 data-i18n="why_title3">Visible Progress</h3>
+            <ul class="list">
+              <li data-i18n="why3_l1">Weekly recap & home tips</li>
+              <li data-i18n="why3_l2">Portfolio of mini‑projects</li>
+              <li data-i18n="why3_l3">Clear roadmap (A1–A2)</li>
+            </ul>
+          </div>
+        </div>
+
+        <h3 style="margin-top:24px" data-i18n="sample_h">Sample Units</h3>
+        <div class="grid-3">
+          <div class="card feature">
+            <h3>🌱 SDG 13</h3>
+            <ul class="list">
+              <li data-i18n="u1_t">Theme: Ocean Guardians</li>
+              <li data-i18n="u1_v">Vocab: sea turtle, plastic bag, clean water</li>
+              <li data-i18n="u1_m">Math: % reduction in waste</li>
+            </ul>
+          </div>
+          <div class="card feature">
+            <h3>🍎 SDG 3</h3>
+            <ul class="list">
+              <li data-i18n="u2_t">Theme: Eat the Rainbow</li>
+              <li data-i18n="u2_v">Vocab: fruit, exercise, healthy</li>
+              <li data-i18n="u2_m">Math: fractions for portions</li>
+            </ul>
+          </div>
+          <div class="card feature">
+            <h3>🚉 SDG 11</h3>
+            <ul class="list">
+              <li data-i18n="u3_t">Theme: Smart Transit</li>
+              <li data-i18n="u3_v">Vocab: train, bus, bicycle</li>
+              <li data-i18n="u3_m">Math: time & distance</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRICING -->
+    <section id="pricing" class="section route hidden">
+      <div class="container">
+        <h2 data-i18n="price_h">Pricing</h2>
+        <div class="card" style="padding:22px">
+          <div class="two" style="align-items:center">
+            <div>
+              <div class="kicker" data-i18n="price_k1">Standard</div>
+              <div class="price-tag" data-i18n="price_main">30 € / hr (1:1)</div>
+              <p class="sub" data-i18n="price_note">Mini‑group on request • Online via Google Meet • CET/CEST timezone</p>
+            </div>
+            <div>
+              <div class="kicker" data-i18n="price_k2">Includes</div>
+              <ul class="list">
+                <li data-i18n="price_i1">Needs analysis & learning menu</li>
+                <li data-i18n="price_i2">Weekly parent recap & home tips</li>
+                <li data-i18n="price_i3">Portfolio & certificates (on milestones)</li>
+              </ul>
+            </div>
+          </div>
+          <div style="margin-top:14px" class="two">
+            <a class="btn" href="#book" data-route="book" data-i18n="cta_book2">Book a Trial</a>
+            <a class="btn btn-outline" href="#courses" data-route="courses" data-i18n="cta_courses2">See Courses</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section id="testimonials" class="section route hidden">
+      <div class="container">
+        <h2 data-i18n="testi_h">What Parents Say</h2>
+        <div class="grid-3">
+          <div class="card feature">
+            <p>“<span data-i18n="t1">My son started speaking simple Mandarin sentences after 6 weeks. The SDG topics made him curious!</span>”</p>
+            <p class="sub">— Anna, Berlin</p>
+          </div>
+          <div class="card feature">
+            <p>「<span data-i18n="t2">老師用遊戲帶孩子學台語，數學也一起練，效果很明顯。</span>」</p>
+            <p class="sub">— Max, München</p>
+          </div>
+          <div class="card feature">
+            <p>“<span data-i18n="t3">Mini‑projects motivate our daughter. Love the weekly recap.</span>”</p>
+            <p class="sub">— Julia, Hamburg</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BLOG -->
+    <section id="blog" class="section route hidden">
+      <div class="container">
+        <h2 data-i18n="blog_h">Blog</h2>
+        <div class="grid-3">
+          <div class="card blog-item">
+            <div class="kicker">2025‑09‑01</div>
+            <h3 data-i18n="b1_h">Why CLIL helps bilingual kids</h3>
+            <p data-i18n="b1_p">CLIL links language to real content like Math & SDGs, making practice natural and meaningful.</p>
+          </div>
+          <div class="card blog-item">
+            <div class="kicker">2025‑08‑18</div>
+            <h3 data-i18n="b2_h">台語 x 數學：分數也可以很好玩</h3>
+            <p data-i18n="b2_p">把分數題變成故事任務，孩子在解題中自然運用語言。</p>
+          </div>
+          <div class="card blog-item">
+            <div class="kicker">2025‑07‑30</div>
+            <h3 data-i18n="b3_h">Deutsch‑friendly tips for families</h3>
+            <p data-i18n="b3_p">Simple routines at home to support Mandarin & Taiwanese learning in Germany.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BOOK (Google Form embed) -->
+    <section id="book" class="section route hidden">
+      <div class="container">
+        <h2 data-i18n="book_h">Book a Trial Lesson</h2>
+        <p class="sub" data-i18n="book_p">Please fill the Google Form below. We’ll reply within 24h by email.</p>
+        <div class="card" style="padding:12px">
+          <iframe title="Booking Form" src="https://docs.google.com/forms/d/e/1FAIpQLSccm4veAsVrfzkiWda241cHDdwwScnPgYplDNTfSPaiMu6iOA/viewform?embedded=true" width="100%" height="900" frameborder="0" marginheight="0" marginwidth="0">Loading…</iframe>
+        </div>
+        <p class="sub"><a class="btn" target="_blank" rel="noopener" href="https://docs.google.com/forms/d/e/1FAIpQLSccm4veAsVrfzkiWda241cHDdwwScnPgYplDNTfSPaiMu6iOA/viewform?usp=dialog" data-i18n="open_form">Open full form in a new tab</a></p>
+        <p class="sub" data-i18n="privacy">We respect your privacy. Data is handled by Google Forms according to Google’s policies.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="container two">
+      <div>
+        <strong data-i18n="brand_name">Lingua Explorer Lab</strong>
+        <div class="sub" data-i18n="foot_tag">Chef‑style CLIL lessons for kids in Germany.</div>
+        <div class="sub">Email: <a href="mailto:s111002217@stu.ntue.edu.tw">s111002217@stu.ntue.edu.tw</a></div>
+      </div>
+      <div class="sub">© <span id="year"></span> <span data-i18n="brand_name">Lingua Explorer Lab</span>. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <script>
+    // --- Simple Router (hash-based) ---
+    const routes = ['home','courses','pricing','testimonials','blog','book'];
+    function setRoute(r){
+      routes.forEach(id=>{
+        const sec = document.getElementById(id);
+        if(!sec) return;
+        sec.classList.toggle('hidden', id!==r);
+      });
+      // header active
+      document.querySelectorAll('[data-route]').forEach(a=>{
+        a.classList.toggle('active', a.getAttribute('data-route')===r);
+      });
+      if(location.hash!==('#'+r)) location.hash = r;
+      window.scrollTo({top:0,behavior:'smooth'});
+    }
+    window.addEventListener('hashchange',()=>{
+      const r = location.hash.replace('#','') || 'home';
+      if(routes.includes(r)) setRoute(r);
+    });
+
+    // --- i18n ---
+    const i18n = {
+      en: {
+        brand_name: 'Lingua Explorer Lab',
+        nav_home:'Home', nav_courses:'Courses', nav_pricing:'Pricing', nav_testimonials:'Testimonials', nav_blog:'Blog', nav_book:'Book Trial',
+        hero_pill:'Bilingual • SDGs • CLIL • 1:1 & Mini-Group',
+        hero_title:'Learn Mandarin & Taiwanese through SDG themes, Math & Stories',
+        hero_sub:'Private “chef‑style” CLIL lessons for kids in Germany (ages 6–12).',
+        hero_note:'Deutsch‑friendly | Game‑based | Weekly parent recap',
+        cta_book:'Book Trial', cta_courses:'View Courses',
+        courses_h:'Courses (CLIL × SDG)',
+        why_kicker:'Why Us', why_title1:'Chef‑Style, Tailored', why_l1:'1:1 or 2–4 kids micro‑class', why_l2:'30–60 min focused sessions', why_l3:'Level & interests first',
+        why_title2:'Language + Content', why2_l1:'Math word problems in Mandarin/Taiwanese', why2_l2:'Global topics: oceans, cities, health', why2_l3:'Story‑based tasks & projects',
+        why_kicker3:'Parents', why_title3:'Visible Progress', why3_l1:'Weekly recap & home tips', why3_l2:'Portfolio of mini‑projects', why3_l3:'Clear roadmap (A1–A2)',
+        sample_h:'Sample Units', u1_t:'Theme: Ocean Guardians', u1_v:'Vocab: sea turtle, plastic bag, clean water', u1_m:'Math: % reduction in waste', u2_t:'Theme: Eat the Rainbow', u2_v:'Vocab: fruit, exercise, healthy', u2_m:'Math: fractions for portions', u3_t:'Theme: Smart Transit', u3_v:'Vocab: train, bus, bicycle', u3_m:'Math: time & distance',
+        price_h:'Pricing', price_k1:'Standard', price_main:'30 € / hr (1:1)', price_note:'Mini‑group on request • Online via Zoom • CET/CEST timezone', price_k2:'Includes', price_i1:'Needs analysis & learning menu', price_i2:'Weekly parent recap & home tips', price_i3:'Portfolio & certificates (on milestones)', cta_book2:'Book a Trial', cta_courses2:'See Courses',
+        testi_h:'What Parents Say', t1:'My son started speaking simple Mandarin sentences after 6 weeks. The SDG topics made him curious!', t2:'老師用遊戲帶孩子學台語，數學也一起練，效果很明顯。', t3:'Mini‑projects motivate our daughter. Love the weekly recap.',
+        blog_h:'Blog', b1_h:'Why CLIL helps bilingual kids', b1_p:'CLIL links language to real content like Math & SDGs, making practice natural and meaningful.', b2_h:'台語 x 數學：分數也可以很好玩', b2_p:'把分數題變成故事任務，孩子在解題中自然運用語言。', b3_h:'Deutsch‑friendly tips for families', b3_p:'Simple routines at home to support Mandarin & Taiwanese learning in Germany.',
+        book_h:'Book a Trial Lesson', book_p:'Please fill the Google Form below. We’ll reply within 24h by email.', open_form:'Open full form in a new tab', privacy:"We respect your privacy. Data is handled by Google Forms according to Google’s policies.",
+        foot_tag:'Chef‑style CLIL lessons for kids in Germany.'
+      },
+      de: {
+        brand_name: 'Lingua Explorer Lab',
+        nav_home:'Start', nav_courses:'Kurse', nav_pricing:'Preise', nav_testimonials:'Erfahrungsberichte', nav_blog:'Blog', nav_book:'Probestunde',
+        hero_pill:'Zweisprachig • SDGs • CLIL • 1:1 & Mini‑Gruppe',
+        hero_title:'Mandarin & Taiwanisch mit SDG‑Themen, Mathe & Geschichten',
+        hero_sub:'Private CLIL‑Einzelnachhilfe für Kinder in Deutschland (6–12 Jahre).',
+        hero_note:'Deutsch‑freundlich | Spielerisch | Wöchentliches Eltern‑Update',
+        cta_book:'Probestunde buchen', cta_courses:'Kurse ansehen',
+        courses_h:'Kurse (CLIL × SDG)',
+        why_kicker:'Warum wir', why_title1:'Wie ein Privatkoch – maßgeschneidert', why_l1:'1:1 oder 2–4 Kinder Mikro‑Gruppe', why_l2:'30–60 Min. fokussierte Einheiten', why_l3:'Niveau & Interessen zuerst',
+        why_title2:'Sprache + Fachinhalt', why2_l1:'Mathe‑Sachaufgaben auf Mandarin/Taiwanisch', why2_l2:'Globale Themen: Ozeane, Städte, Gesundheit', why2_l3:'Story‑basierte Aufgaben & Projekte',
+        why_kicker3:'Eltern', why_title3:'Sichtbarer Fortschritt', why3_l1:'Wöchentliches Feedback & Tipps fürs Zuhause', why3_l2:'Portfolio mit Mini‑Projekten', why3_l3:'Klarer Fahrplan (A1–A2)',
+        sample_h:'Beispiel‑Module', u1_t:'Thema: Ozean‑Schützer', u1_v:'Vokabular: Meeresschildkröte, Plastiktüte, sauberes Wasser', u1_m:'Mathe: %‑Reduktion von Abfall', u2_t:'Thema: Iss den Regenbogen', u2_v:'Vokabular: Obst, Bewegung, gesund', u2_m:'Mathe: Bruchteile für Portionen', u3_t:'Thema: Smarter Verkehr', u3_v:'Vokabular: Zug, Bus, Fahrrad', u3_m:'Mathe: Zeit & Distanz',
+        price_h:'Preise', price_k1:'Standard', price_main:'30 € / Std (Einzelunterricht)', price_note:'Mini‑Gruppe auf Anfrage • Online via Zoom • CET/CEST', price_k2:'Enthält', price_i1:'Bedarfsanalyse & Lernmenü', price_i2:'Wöchentliches Eltern‑Update & Tipps', price_i3:'Portfolio & Zertifikate (bei Meilensteinen)', cta_book2:'Probestunde buchen', cta_courses2:'Kurse ansehen',
+        testi_h:'Stimmen der Eltern', t1:'Mein Sohn sprach nach 6 Wochen einfache Mandarin‑Sätze. Die SDG‑Themen haben ihn neugierig gemacht!', t2:'老師用遊戲帶孩子學台語，數學也一起練，效果很明顯。', t3:'Mini‑Projekte motivieren unsere Tochter. Wir lieben das Wochen‑Update.',
+        blog_h:'Blog', b1_h:'Warum CLIL zweisprachigen Kindern hilft', b1_p:'CLIL verknüpft Sprache mit Inhalten wie Mathe & SDGs – natürlich & sinnvoll.', b2_h:'台語 x 數學：分數也可以很好玩', b2_p:'把分數題變成故事任務，孩子在解題中自然運用語言。', b3_h:'Deutsch‑freundliche Tipps für Familien', b3_p:'Einfache Routinen zuhause für Mandarin & Taiwanisch in Deutschland.',
+        book_h:'Probestunde buchen', book_p:'Bitte das Formular unten ausfüllen. Wir antworten innerhalb von 24 Std. per E‑Mail.', open_form:'Formular in neuem Tab öffnen', privacy:'Ihre Daten werden über Google Forms verarbeitet (siehe Google‑Richtlinien).',
+        foot_tag:'Chef‑Style‑CLIL‑Unterricht für Kinder in Deutschland.'
+      },
+      zh: {
+        brand_name: 'Lingua Explorer Lab',
+        nav_home:'首頁', nav_courses:'課程', nav_pricing:'價格', nav_testimonials:'見證', nav_blog:'部落格', nav_book:'預約試上',
+        hero_pill:'雙語 • SDGs • CLIL • 1 對 1 / 小班',
+        hero_title:'用 SDG、數學與故事學中文／台語',
+        hero_sub:'像私廚一樣的 CLIL 雙語課程｜德國在地 6–12 歲孩童。',
+        hero_note:'友善德語家庭｜遊戲化｜每週家長回饋',
+        cta_book:'預約試上', cta_courses:'查看課程',
+        courses_h:'課程（CLIL × SDG）',
+        why_kicker:'為什麼選我們', why_title1:'私廚式・量身打造', why_l1:'1 對 1 或 2–4 人小班', why_l2:'每堂 30–60 分鐘專注學習', why_l3:'依程度與興趣設計',
+        why_title2:'語言 + 學科內容', why2_l1:'中文／台語數學應用題', why2_l2:'全球議題：海洋、城市、健康', why2_l3:'故事任務與專題作品',
+        why_kicker3:'給家長的', why_title3:'看得見的進步', why3_l1:'每週回饋與在家練習建議', why3_l2:'學習作品集追蹤', why3_l3:'清楚路徑（A1–A2）',
+        sample_h:'課程示例', u1_t:'主題：海洋守護', u1_v:'詞彙：海龜、塑膠袋、乾淨的水', u1_m:'數學：垃圾減量百分比', u2_t:'主題：彩虹飲食', u2_v:'詞彙：水果、運動、健康', u2_m:'數學：份量分數', u3_t:'主題：聰明交通', u3_v:'詞彙：火車、公車、自行車', u3_m:'數學：時間與距離',
+        price_h:'價格', price_k1:'標準', price_main:'30 € / 時（1 對 1）', price_note:'小班價格另議｜Zoom 線上｜中歐時區', price_k2:'包含', price_i1:'學習需求分析與專屬學習菜單', price_i2:'每週家長回饋與在家學習建議', price_i3:'作品集與階段性證書', cta_book2:'預約試上', cta_courses2:'查看課程',
+        testi_h:'家長回饋', t1:'孩子 6 週後能說出簡單中文句子，SDG 主題讓他超好奇！', t2:'老師用遊戲帶孩子學台語，數學也一起練，效果很明顯。', t3:'小專題很有動機，每週回顧很實用。',
+        blog_h:'部落格', b1_h:'為什麼 CLIL 對雙語孩子有效', b1_p:'把語言連到數學與 SDG 內容，練習更自然有意義。', b2_h:'台語 x 數學：分數也可以很好玩', b2_p:'把分數題變成故事任務，在解題中自然用語言。', b3_h:'德國家庭也適用的雙語小撇步', b3_p:'在家建立簡單的中文／台語日常儀式。',
+        book_h:'預約試上', book_p:'請在下方填寫 Google 表單，我們將於 24 小時內回覆。', open_form:'在新分頁開啟完整表單', privacy:'我們尊重您的資料隱私；表單由 Google Forms 處理。',
+        foot_tag:'為在德國的孩子打造的私廚式 CLIL 雙語課。'
+      }
+    };
+    function applyI18n(lang){
+      const dict = i18n[lang] || i18n.en;
+      document.querySelectorAll('[data-i18n]').forEach(el=>{
+        const k = el.getAttribute('data-i18n');
+        if(dict[k]!==undefined){ el.textContent = dict[k]; }
+      });
+      localStorage.setItem('lel_lang', lang);
+      document.documentElement.lang = lang === 'zh' ? 'zh-Hant' : lang;
+    }
+
+    // init
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const initLang = localStorage.getItem('lel_lang') || 'en';
+    applyI18n(initLang);
+    setRoute((location.hash||'#home').replace('#',''));
+
+    // nav clicks (prevent default)
+    document.querySelectorAll('[data-route]').forEach(a=>{
+      a.addEventListener('click', (e)=>{
+        const r = a.getAttribute('data-route');
+        setRoute(r);
+      });
+    });
+
+    // language switch buttons
+    document.querySelectorAll('.lang-switch [data-lang]').forEach(btn=>{
+      btn.addEventListener('click',()=> applyI18n(btn.getAttribute('data-lang')));
+    });
+  </script>
+</body>
+</html>
